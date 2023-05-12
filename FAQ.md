@@ -98,7 +98,6 @@ These include but are not limited to:
 * @libp2p/websockets
 * @libp2p/tcp
 
-
 [ipfs]: https://ipfs.io
 [js-IPFS]: https://github.com/ipfs/js-ipfs
 [kubo]: https://github.com/ipfs/kubo
