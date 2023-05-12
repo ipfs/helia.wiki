@@ -4,30 +4,30 @@
 
 ## Table of contents <!-- omit in toc -->
 
-- [👩‍👧 What is the relationship of Helia to js-ipfs?](#-what-is-the-relationship-of-helia-to-js-ipfs)
+- [👩‍👧 What is the relationship of Helia to js-IPFS?](#-what-is-the-relationship-of-helia-to-js-ipfs)
 - [🤝 How does Helia guarantee compatibility with Kubo and other IPFS implementations?](#-how-does-helia-guarantee-compatibility-with-kubo-and-other-ipfs-implementations)
-- [🏎️ How does it perform compared to other implementations including js-ipfs?](#️-how-does-it-perform-compared-to-other-implementations-including-js-ipfs)
+- [🏎️ How does it perform compared to other implementations including js-IPFS?](#️-how-does-it-perform-compared-to-other-implementations-including-js-ipfs)
   - [🗑️ Garbage collection](#️-garbage-collection)
-- [🙃 Why consider using Helia over js-ipfs](#-why-consider-using-helia-over-js-ipfs)
+- [🙃 Why consider using Helia over js-IPFS](#-why-consider-using-helia-over-js-ipfs)
 - [🤷 Why use Helia over the kubo-rpc-client](#-why-use-helia-over-the-kubo-rpc-client)
 - [🧭 What mechanisms does Helia have for content and peer routing?](#-what-mechanisms-does-helia-have-for-content-and-peer-routing)
 - [🚌 What data transports does Helia have](#-what-data-transports-does-helia-have)
 
-### 👩‍👧 What is the relationship of Helia to js-ipfs?
+### 👩‍👧 What is the relationship of Helia to js-IPFS?
 
-[IPFS] is a suite of specifications and tools that concern data addressing and transfer. Historically it's also been the name of two applications that implement those protocols in Go ([Kubo]) and JavaScript ([js-ipfs]).
+[IPFS] is a suite of specifications and tools that concern data addressing and transfer. Historically it's also been the name of two applications that implement those protocols in Go ([Kubo]) and JavaScript ([js-IPFS]).
 
 With [Filecoin] development, [Protocol Labs] found that progress towards the goal of "one protocol multiple implementations" was smoother when implementations did not contain the word "Filecoin" as by including that term, people consciously or unconsciously assume that one project is somehow "blessed", favoured or otherwise more important than another.
 
-So in [late 2021](https://github.com/ipfs/ipfs/issues/470) a plan was enacted to remove the word "IPFS" from go-ipfs and js-ipfs and free up the space for multiple alternative implementations, which would be free to innovate on their own terms and perhaps specialize for certain tasks or environments.
+So in [late 2021](https://github.com/ipfs/ipfs/issues/470) a plan was enacted to remove the word "IPFS" from go-IPFS and js-IPFS and free up the space for multiple alternative implementations, which would be free to innovate on their own terms and perhaps specialize for certain tasks or environments.
 
-go-ipfs was renamed [Kubo] and carried on as usual, but for js-ipfs we wanted to take the opportunity to have another look at what an implementation of IPFS in JS could look like and to apply learnings from the previous years of development.
+go-ipfs was renamed [Kubo] and carried on as usual, but for js-IPFS we wanted to take the opportunity to have another look at what an implementation of IPFS in JS could look like and to apply learnings from the previous years of development.
 
-The result of this is Helia - a new implementation of IPFS in JavaScript that is designed to be more modular and lightweight than js-ipfs which focusses on the most important use cases of IPFS in JavaScript.
+The result of this is Helia - a new implementation of IPFS in JavaScript that is designed to be more modular and lightweight than js-IPFS which focusses on the most important use cases of IPFS in JavaScript.
 
-It shares some internal components with js-ipfs - [libp2p], [bitswap] etc but has a [redesigned API](https://ipfs.github.io/helia/interfaces/_helia_interface.Helia.html) that will enable the next generation of distributed applications.
+It shares some internal components with js-IPFS - [libp2p], [bitswap] etc but has a [redesigned API](https://ipfs.github.io/helia/interfaces/_helia_interface.Helia.html) that will enable the next generation of distributed applications.
 
-[js-ipfs is being retired in favour of Helia](https://github.com/ipfs/js-ipfs/issues/4336).  Read more about the [thought processes](./MANIFESTO.md) that informed Helia's design, check out the [examples](https://github.com/ipfs-examples/helia-examples) and start porting your application today!
+[js-IPFS is being retired in favour of Helia](https://github.com/ipfs/js-ipfs/issues/4336).  Read more about the [thought processes](./MANIFESTO.md) that informed Helia's design, check out the [examples](https://github.com/ipfs-examples/helia-examples) and start porting your application today!
 
 ### 🤝 How does Helia guarantee compatibility with Kubo and other IPFS implementations?
 
@@ -43,7 +43,7 @@ See:
 
 Other modules should implement an interop suite which can be linked to from here.
 
-### 🏎️ How does it perform compared to other implementations including js-ipfs?
+### 🏎️ How does it perform compared to other implementations including js-IPFS?
 
 For the areas that have been benchmarked, very favourably.
 
@@ -51,27 +51,19 @@ There is a [benchmarking suite](./benchmarks) in this repository which will be e
 
 #### 🗑️ Garbage collection
 
-Helia uses reference counting for garbage collection.  This has proven to be much more scalable than the approaches taken by js-ipfs or Kubo.
+Helia uses reference counting for garbage collection.  This has proven to be much more scalable than the approaches taken by js-IPFS or Kubo.
 
 Please see [#36](https://github.com/ipfs/helia/pull/36#issuecomment-1441403221) for graphs and discussion of the results.
 
-[ipfs]: https://ipfs.io
-[js-ipfs]: https://github.com/ipfs/js-ipfs
-[kubo]: https://github.com/ipfs/kubo
-[filecoin]: https://filecoin.io
-[Protocol Labs]: https://protocol.ai
-[libp2p]: https://github.com/libp2p/js-libp2p
-[bitswap]: https://github.com/ipfs/js-ipfs-bitswap
-
-### 🙃 Why consider using Helia over js-ipfs
+### 🙃 Why consider using Helia over js-IPFS
 
 Helia is a fresh look at what a fully-featured IPFS implementation written in JavaScript could look like.
 
-From it's inception js-ipfs was intended to be an API-compatible clone of what was go-ipfs and has since been renamed Kubo.  Over time this began to make less sense as more and more features were added to Kubo, js-ipfs struggled to keep pace and even then not all of the added features made sense in a JS context.
+From it's inception js-IPFS was intended to be an API-compatible clone of what was go-IPFS and has since been renamed Kubo.  Over time this began to make less sense as more and more features were added to Kubo, js-IPFS struggled to keep pace and even then not all of the added features made sense in a JS context.
 
-Although compatible on the wire with Kubo and other interfaces, Helia is not constrained by the Kubo API and is free to innovate in ways that empower JS use cases.  For example there's no need to follow the kitchen-sink approach of the Kubo/js-ipfs, instead users can keep their applications lightweight but just pulling in the features they use.
+Although compatible on the wire with Kubo and other interfaces, Helia is not constrained by the Kubo API and is free to innovate in ways that empower JS use cases.  For example there's no need to follow the kitchen-sink approach of the Kubo/js-IPFS, instead users can keep their applications lightweight but just pulling in the features they use.
 
-js-ipfs is [deprecated](https://github.com/ipfs/js-ipfs/issues/4336) and will receive no further updates outside of emergency security fixes.
+js-IPFS is [deprecated](https://github.com/ipfs/js-ipfs/issues/4336) and will receive no further updates outside of emergency security fixes.
 
 ### 🤷 Why use Helia over the kubo-rpc-client
 
@@ -105,3 +97,12 @@ These include but are not limited to:
 * @libp2p/webrtc
 * @libp2p/websockets
 * @libp2p/tcp
+
+
+[ipfs]: https://ipfs.io
+[js-IPFS]: https://github.com/ipfs/js-ipfs
+[kubo]: https://github.com/ipfs/kubo
+[filecoin]: https://filecoin.io
+[Protocol Labs]: https://protocol.ai
+[libp2p]: https://github.com/libp2p/js-libp2p
+[bitswap]: https://github.com/ipfs/js-ipfs-bitswap
