@@ -1,8 +1,4 @@
-# Migrating from js-IPFS <!-- omit in toc -->
-
-How to migrate your application from js-IPFS to Helia.
-
-## Table of contents <!-- omit in toc -->
+# Table of contents <!-- omit in toc -->
 
 - [Getting started](#getting-started)
 - [Examples](#examples)
@@ -14,7 +10,7 @@ How to migrate your application from js-IPFS to Helia.
   - [DAG](#dag)
   - [DHT](#dht)
   - [Files](#files)
-  - [Regular Files API](#regular-files-api)
+    - [Regular Files API](#regular-files-api)
   - [MFS](#mfs)
   - [Key](#key)
   - [Miscellaneous](#miscellaneous)
@@ -34,7 +30,7 @@ How to migrate your application from js-IPFS to Helia.
   - [Stats](#stats)
   - [Swarm](#swarm)
 
-## Getting started
+# Getting started
 
 **js-IPFS**
 
@@ -60,7 +56,7 @@ await helia.stop()
 // the node is stopped
 ```
 
-## Examples
+# Examples
 
 js-IPFS has a comprehensive [examples repo](https://github.com/ipfs-examples/js-ipfs-examples) that shows how to integrate with common build tools and accomplish common tasks in fork-n-go style repos that make it easy to hit the ground running.
 
@@ -68,11 +64,11 @@ The good news is that most of these have or are in the process of being converte
 
 Please see the [Helia examples repo](https://github.com/ipfs-examples/helia-examples) for ones that have made the jump and open an issue for any ones that are missing or better yet open a PR!
 
-## Core API
+# Core API
 
 How to perform the tasks with Helia that you previously used the js-IPFS API for.
 
-### Bitswap
+## Bitswap
 
 At the time of writing there's no way to interact with Bitswap inside Helia.
 
@@ -84,7 +80,7 @@ See:
 
 * [@libp2p/prometheus-metrics](https://github.com/libp2p/js-libp2p-prometheus-metrics)
 
-### Block
+## Block
 
 Instead of accessing the block API you can access Helia's blockstore directly:
 
@@ -106,7 +102,7 @@ await helia.blockstore.put(cid, buf)
 
 Please see [interface-blockstore](https://ipfs.github.io/js-stores/interfaces/interface_blockstore.Blockstore.html) for full details of all available methods.
 
-### Bootstrap
+## Bootstrap
 
 The bootstrap API has been retired. Please configure [@libp2p/bootstrap]() directly.
 
@@ -137,7 +133,7 @@ const node = await createHelia({
 })
 ```
 
-### Config
+## Config
 
 The config API has been retired. Please configure Helia directly.
 
@@ -159,7 +155,7 @@ const node = await createHelia({
 
 Please see the docs for the [HeliaInit](https://ipfs.github.io/helia/interfaces/helia.HeliaInit.html) type for all config options.
 
-### DAG
+## DAG
 
 The DAG API has been retired. To conduct similar operations please use one of the helper modules or write your own!
 
@@ -190,7 +186,7 @@ For more data types, see:
 * [@helia/dag-json](https://github.com/ipfs/helia-dag-json)
 * [@helia/dag-cbor](https://github.com/ipfs/helia-dag-cbor)
 
-### DHT
+## DHT
 
 DHT operations are now available on  the `.libp2p` object.
 
@@ -225,7 +221,7 @@ for await (const event of helia.libp2p.services.dht.findPeer(peerId)) {
 
 Please see the docs for the [KadDHT](https://libp2p.github.io/js-libp2p-kad-dht/interfaces/KadDHT.html) type for details of all available operations.
 
-### Files
+## Files
 
 The regular files API and the MFS have been unified into the [@helia/unixfs](https://github.com/ipfs/helia-unixfs) module.
 
@@ -248,7 +244,7 @@ const cid = await fs.importBytes(buf)
 
 Please see the docs for the [UnixFS](https://ipfs.github.io/helia-unixfs/interfaces/_helia_unixfs.UnixFS.html) type for full details of all available operations.
 
-### MFS
+## MFS
 
 **js-IPFS**
 
@@ -274,7 +270,7 @@ const updatedDirCid = await fs.cp(cid, emptyDirCid, '/foo/bar.txt')
 
 Please see the docs for the [UnixFS](https://ipfs.github.io/helia-unixfs/interfaces/_helia_unixfs.UnixFS.html) type for full details of all available operations.
 
-### Key
+## Key
 
 Key operations are now available on  the `.libp2p` object.
 
@@ -296,9 +292,9 @@ await helia.libp2p.keyChain.listKeys()
 
 Please see the docs for the [KeyChain](https://libp2p.github.io/js-libp2p-interfaces/interfaces/_libp2p_interface_keychain.KeyChain.html) type for full details of all available operations.
 
-### Miscellaneous
+## Miscellaneous
 
-#### id
+### id
 
 The `id` method has been retired. The equivalent information can be accessed from the `.libp2p` property directly.
 
@@ -320,11 +316,11 @@ const multiaddrs = helia.libp2p.getMultiaddrs()
 // etc
 ```
 
-#### version
+### version
 
 The `version` method has been retired. This can be read from the relevant `package.json` of your project's dependencies.
 
-#### dns (DNSLink)
+### dns (DNSLink)
 
 [DNSLink](https://docs.ipfs.tech/concepts/dnslink/) entries can be resolved using the [@helia/ipns](https://github.com/ipfs/helia-ipns) module.
 
@@ -345,11 +341,11 @@ const result = await i.resolveDns('ipfs.io')
 
 Please see the docs for the [resolveDns](https://ipfs.github.io/helia-ipns/interfaces/_helia_ipns.IPNS.html#resolveDns) method for full details of all options.
 
-#### stop
+### stop
 
 This API is the same, a `.stop` method on the root object that returns a promise.
 
-#### ping
+### ping
 
 Ping operations are now available on  the `.libp2p` object.
 
@@ -381,11 +377,11 @@ const result = await libp2p.services.ping.ping(peerId)
 
 Please see the docs for the [PingService](https://libp2p.github.io/js-libp2p/interfaces/ping.PingService.html) type for full details of all available operations.
 
-#### resolve
+### resolve
 
 The resolve method has been retired. Please use the `@helia/ipns` module to resolve IPNS names and DNSLink entries from domain names.
 
-### Name (IPNS)
+## Name (IPNS)
 
 [IPNS](https://docs.ipfs.tech/concepts/ipns/) operations are carried out using the [@helia/ipns](https://github.com/ipfs/helia-ipns) module.
 
@@ -419,7 +415,7 @@ const cid = name.resolve(peerId)
 
 Please see the docs for the [IPNS](https://ipfs.github.io/helia-ipns/interfaces/_helia_ipns.IPNS.html) type for all available operations and options.
 
-#### Namesys PubSub
+### Namesys PubSub
 
 To perform IPNS over PubSub operations, configure `@helia/pubsub` with the [pubsub routing](https://github.com/ipfs/helia-ipns/blob/main/packages/ipns/src/routing/pubsub.ts) and perform IPNS operations as normal.
 
@@ -437,7 +433,7 @@ const name = ipns(helia, [
 await name.publish(peerId, cid)
 ```
 
-### Object
+## Object
 
 The Object API has been retired. Please use the `@helia/unixfs` module for mutating UnixFS file systems or the `@ipld/dag-pb` module to manipulate DAGs directly.
 
@@ -461,7 +457,7 @@ const fs = unixfs(helia)
 const updatedCid = await fs.cp(dirCid, containingCid, 'new folder')
 ```
 
-### Pin
+## Pin
 
 Helia's pinning API is similar to the one from js-IPFS except it's [much, much faster](https://github.com/ipfs/helia/pull/36).
 
@@ -483,7 +479,7 @@ await helia.pin.ls()
 
 Please see the docs for the [Pins](https://ipfs.github.io/helia/interfaces/_helia_interface._internal_.Pins.html) type for all available operations and options.
 
-### PubSub
+## PubSub
 
 PubSub operations are now available on the `.libp2p` object.
 
@@ -522,13 +518,13 @@ await libp2p.services.pubsub.addEventListener('message', (evt) => {
 
 Please see the docs for the [ChainSafe Gossipsub docs](https://github.com/ChainSafe/js-libp2p-gossipsub#api) type for full details of all available operations.
 
-### Refs
+## Refs
 
 The Refs API has been retired.
 
 If you would like to see similar functionality please publish a module and open a PR here to add it to the docs!
 
-### Repo
+## Repo
 
 The Repo API has been retired.
 
@@ -546,7 +542,7 @@ await ipfs.repo.gc
 await helia.gc()
 ```
 
-### Stats
+## Stats
 
 The Stats API has been retired.
 
@@ -556,7 +552,7 @@ See:
 
 * [@libp2p/prometheus-metrics](https://github.com/libp2p/js-libp2p-prometheus-metrics)
 
-### Swarm
+## Swarm
 
 Swarm operations are now carried out be invoking methods on the `.libp2p` object.
 
