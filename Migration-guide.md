@@ -78,6 +78,12 @@ At the time of writing there's no way to interact with Bitswap inside Helia.
 
 This will be enabled in a future release - please check in on #98 for the current status of this effort.
 
+Comprehensive metrics about your running node, including the state of the bitswap wantlist can be collected using implementations of [@libp2p/interface-metrics](https://libp2p.github.io/js-libp2p-interfaces/modules/_libp2p_interface_metrics.html).
+
+See:
+
+* [@libp2p/prometheus-metrics](https://github.com/libp2p/js-libp2p-prometheus-metrics)
+
 ### Block
 
 Instead of accessing the block API you can access Helia's blockstore directly:
