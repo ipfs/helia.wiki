@@ -81,11 +81,11 @@ Helia supports all of the existing libp2p content and peer routing mechanisms.
 
 These include but are not limited to:
 
-* @libp2p/kad-dht
-* @libp2p/ipni-content-routing
-* @libp2p/reframe-content-routing
-* @libp2p/delegated-content-routing
-* @libp2p/delegated-peer-routing
+* [@libp2p/kad-dht](https://github.com/libp2p/js-libp2p-kad-dht)
+* [@libp2p/ipni-content-routing](https://github.com/libp2p/js-ipni-content-routing)
+* [@libp2p/reframe-content-routing](https://github.com/libp2p/js-reframe-content-routing)
+* [@libp2p/delegated-content-routing](https://github.com/libp2p/js-libp2p-delegated-content-routing)
+* [@libp2p/delegated-peer-routing](https://github.com/libp2p/js-libp2p-delegated-peer-routing)
 
 ### 🚌 What data transports does Helia have
 
@@ -93,10 +93,10 @@ Helia supports all of the existing libp2p transports.
 
 These include but are not limited to:
 
-* @libp2p/webtransport
-* @libp2p/webrtc
-* @libp2p/websockets
-* @libp2p/tcp
+* [@libp2p/webtransport](https://github.com/libp2p/js-libp2p-webtransport)
+* [@libp2p/webrtc](https://github.com/libp2p/js-libp2p-webrtc)
+* [@libp2p/websockets](https://github.com/libp2p/js-libp2p-websockets)
+* [@libp2p/tcp](https://github.com/libp2p/js-libp2p-tcp)
 
 [ipfs]: https://ipfs.io
 [js-IPFS]: https://github.com/ipfs/js-ipfs
