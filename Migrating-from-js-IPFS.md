@@ -72,7 +72,7 @@ How to perform the tasks with Helia that you previously used the js-IPFS API for
 
 At the time of writing there's no way to interact with Bitswap inside Helia.
 
-This will be enabled in a future release - please check in on #98 for the current status of this effort.
+This will be enabled in a future release - please check in on [#98](https://github.com/ipfs/helia/issues/98) for the current status of this effort.
 
 Comprehensive metrics about your running node, including the state of the bitswap wantlist can be collected using implementations of [@libp2p/interface-metrics](https://libp2p.github.io/js-libp2p-interfaces/modules/_libp2p_interface_metrics.html).
 
@@ -508,7 +508,7 @@ const helia = await createHelia({
   })
 })
 
-await libp2p.services.pubsub.addEventListener('message', (evt) => {
+await helia.libp2p.services.pubsub.addEventListener('message', (evt) => {
   if (evt.detail.topic === 'topic') {
     // handle message
   }
