@@ -87,9 +87,9 @@ These include but are not limited to:
 * [@libp2p/delegated-content-routing](https://github.com/libp2p/js-libp2p-delegated-content-routing)
 * [@libp2p/delegated-peer-routing](https://github.com/libp2p/js-libp2p-delegated-peer-routing)
 
-### 🚌 What data transports does Helia have
+### 🚌 What data transports does Helia have?
 
-Helia supports all of the existing libp2p transports.
+Helia supports all of the existing [libp2p transports](https://libp2p.io/implementations/#transports).
 
 These include but are not limited to:
 
