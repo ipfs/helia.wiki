@@ -55,7 +55,7 @@ Helia uses reference counting for garbage collection.  This has proven to be muc
 
 Please see [#36](https://github.com/ipfs/helia/pull/36#issuecomment-1441403221) for graphs and discussion of the results.
 
-### 🙃 Why consider using Helia over js-IPFS
+### 🙃 Why consider using Helia over js-IPFS?
 
 Helia is a fresh look at what a fully-featured IPFS implementation written in JavaScript could look like.
 
@@ -65,7 +65,7 @@ Although compatible on the wire with Kubo and other interfaces, Helia is not con
 
 js-IPFS is [deprecated](https://github.com/ipfs/js-ipfs/issues/4336) and will receive no further updates outside of emergency security fixes.
 
-### 🤷 Why use Helia over the kubo-rpc-client
+### 🤷 Why use Helia over the kubo-rpc-client?
 
 Helia and the kubo-rpc-client are fundamentally different beasts.
 
