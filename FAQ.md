@@ -1,17 +1,4 @@
-# 🙋 FAQ <!-- omit in toc -->
-
 > Please open an issue if you'd like something addressed here
-
-## Table of contents <!-- omit in toc -->
-
-- [👩‍👧 What is the relationship of Helia to js-IPFS?](#-what-is-the-relationship-of-helia-to-js-ipfs)
-- [🤝 How does Helia guarantee compatibility with Kubo and other IPFS implementations?](#-how-does-helia-guarantee-compatibility-with-kubo-and-other-ipfs-implementations)
-- [🏎️ How does it perform compared to other implementations including js-IPFS?](#️-how-does-it-perform-compared-to-other-implementations-including-js-ipfs)
-  - [🗑️ Garbage collection](#️-garbage-collection)
-- [🙃 Why consider using Helia over js-IPFS](#-why-consider-using-helia-over-js-ipfs)
-- [🤷 Why use Helia over the kubo-rpc-client](#-why-use-helia-over-the-kubo-rpc-client)
-- [🧭 What mechanisms does Helia have for content and peer routing?](#-what-mechanisms-does-helia-have-for-content-and-peer-routing)
-- [🚌 What data transports does Helia have](#-what-data-transports-does-helia-have)
 
 ### 👩‍👧 What is the relationship of Helia to js-IPFS?
 
