@@ -1,35 +1,3 @@
-# Table of contents <!-- omit in toc -->
-
-- [Getting started](#getting-started)
-- [Examples](#examples)
-- [Core API](#core-api)
-  - [Bitswap](#bitswap)
-  - [Block](#block)
-  - [Bootstrap](#bootstrap)
-  - [Config](#config)
-  - [DAG](#dag)
-  - [DHT](#dht)
-  - [Files](#files)
-    - [Regular Files API](#regular-files-api)
-  - [MFS](#mfs)
-  - [Key](#key)
-  - [Miscellaneous](#miscellaneous)
-    - [id](#id)
-    - [version](#version)
-    - [dns (DNSLink)](#dns-dnslink)
-    - [stop](#stop)
-    - [ping](#ping)
-    - [resolve](#resolve)
-  - [Name (IPNS)](#name-ipns)
-    - [Namesys PubSub](#namesys-pubsub)
-  - [Object](#object)
-  - [Pin](#pin)
-  - [PubSub](#pubsub)
-  - [Refs](#refs)
-  - [Repo](#repo)
-  - [Stats](#stats)
-  - [Swarm](#swarm)
-
 # Getting started
 
 **js-IPFS**
