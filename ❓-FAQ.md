@@ -85,6 +85,16 @@ These include but are not limited to:
 * [@libp2p/websockets](https://github.com/libp2p/js-libp2p-websockets)
 * [@libp2p/tcp](https://github.com/libp2p/js-libp2p-tcp)
 
+### 👋 How does Helia "identify" itself?
+Unless manually specified in the `libp2p` instance, Helia will use the following string to identify itself during `Indetify`:
+
+`helia/x.x.x libp2p/x.x.x UserAgent=$USER_AGENT`
+
+where $USER_AGENT is either the current node.js version (e.g., `v18.16.0`) or the browser's user agent string (e.g., `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36`).
+
+See [`addHeliaToAgentVersion`](https://github.com/ipfs/helia/blob/ed4985677b62021f76541354ad06b70bd53e929a/packages/helia/src/index.ts#L144) for the source.
+
+
 [ipfs]: https://ipfs.io
 [js-IPFS]: https://github.com/ipfs/js-ipfs
 [kubo]: https://github.com/ipfs/kubo
