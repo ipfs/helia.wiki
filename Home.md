@@ -9,6 +9,7 @@ Various pages:
 * [🎥 Recordings and Presentations](./Recordings-and-Presentations)
 * [🚀 Projects using Helia](./Projects-using-Helia)
 * [🌞 Branding](./Branding)
+* [💭 Meta](./Meta)
 
 Other important links:
 * [📒 API Docs](https://ipfs.github.io/helia)
