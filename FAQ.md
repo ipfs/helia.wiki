@@ -20,7 +20,7 @@ It shares some internal components with js-IPFS - [libp2p], [bitswap] etc but ha
 
 Each Helia component has an interop suite that tests compatibility with other IPFS implementations.  These tests run during CI as part of each PR and before a release.
 
-Initially they test compatibility with Kubo but if you maintain another IPFS implementation please open an issue or a PR to get added to the test matrix.
+Initially they test compatibility with Kubo, but if you maintain another IPFS implementation, please open an issue or a PR to get added to the test matrix.
 
 See:
 
@@ -29,6 +29,8 @@ See:
 * [@helia/unixfs interop](https://github.com/ipfs/helia-unixfs/tree/main/packages/interop)
 
 Other modules should implement an interop suite which can be linked to from here.
+
+Note that Helia does not rely on https://github.com/ipfs/interop.  That repo is relied upon by Kubo for its interoperability with other implementations.
 
 ### 🏎️ How does it perform compared to other implementations including js-IPFS?
 
