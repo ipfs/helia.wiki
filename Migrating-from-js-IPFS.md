@@ -44,9 +44,7 @@ This will be enabled in a future release - please check in on [#98](https://gith
 
 Comprehensive metrics about your running node, including the state of the bitswap wantlist can be collected using implementations of [@libp2p/interface-metrics](https://libp2p.github.io/js-libp2p-interfaces/modules/_libp2p_interface_metrics.html).
 
-See:
-
-* [@libp2p/prometheus-metrics](https://github.com/libp2p/js-libp2p-prometheus-metrics)
+For example if you configure [@libp2p/prometheus-metrics](https://github.com/libp2p/js-libp2p-prometheus-metrics) and collect data using [Graphana](https://grafana.com/) or [Prometheus](https://prometheus.io/) you will see several metrics prefixed with `ipfs_bitswap_`, for example the size of the wantlist (`ipfs_bitswap_wantlist`), peer stats (`ipfs_bitswap_stats_peers`), etc.
 
 ## Block
 
