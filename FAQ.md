@@ -40,7 +40,8 @@ There is a [benchmarking suite](./benchmarks) in this repository which will be e
 
 Helia uses reference counting for garbage collection.  This has proven to be much more scalable than the approaches taken by js-IPFS or Kubo.
 
-Please see [#36](https://github.com/ipfs/helia/pull/36#issuecomment-1441403221) for graphs and discussion of the results.
+* [#36](https://github.com/ipfs/helia/pull/36#issuecomment-1441403221) contains for graphs and discussion of the results.
+* The Pinning & Garbage Collection section of this talk on [Helia performance at the 2023 IPFS Althing](https://youtu.be/zPeLYosZ3Ak?t=616) has a similar treatment
 
 ### 🙃 Why consider using Helia over js-IPFS?
 
