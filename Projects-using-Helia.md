@@ -1,3 +1,5 @@
+Helia is in its early days.  If you're using Helia in production or have a novel usecase, we'd love to hear.  Please open an issue so we can learn more!
+
 ## zzzync
 * https://github.com/tabcat/zzzync
 * Date added: 2023-05-04
