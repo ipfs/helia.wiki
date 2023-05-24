@@ -71,8 +71,6 @@ These include but are not limited to:
 * [@libp2p/kad-dht](https://github.com/libp2p/js-libp2p-kad-dht)
 * [@libp2p/ipni-content-routing](https://github.com/libp2p/js-ipni-content-routing)
 * [@libp2p/reframe-content-routing](https://github.com/libp2p/js-reframe-content-routing)
-* [@libp2p/delegated-content-routing](https://github.com/libp2p/js-libp2p-delegated-content-routing)
-* [@libp2p/delegated-peer-routing](https://github.com/libp2p/js-libp2p-delegated-peer-routing)
 
 ### 🚌 What data transports does Helia have?
 
