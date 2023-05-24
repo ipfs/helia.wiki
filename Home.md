@@ -5,7 +5,7 @@ In general, we're relying on the right-hand side for navigation.
 Various pages:
 * [🗣️ Manifesto](./Manifesto)
 * [❓ FAQ](./FAQ)
-* [🚛 Migrating from js IPFS](./Migrating-from-js-IPFS)
+* [🚛 Migrating from js-IPFS](./Migrating-from-js-IPFS)
 * [🎥 Recordings and Presentations](./Recordings-and-Presentations)
 * [🚀 Projects using Helia](./Projects-using-Helia)
 * [🌞 Branding](./Branding)
