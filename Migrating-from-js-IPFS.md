@@ -133,6 +133,8 @@ const cid = await ipfs.dag.put({
 }, {
   storeCodec: 'json'
 })
+
+const obj = await ipfs.dag.get(cid)
 // etc
 ```
 
@@ -143,6 +145,9 @@ import { json } from '@helia/json'
 
 const j = json(helia)
 const cid = await j.add({ hello: 'world' })
+
+const obj = await j.get(cid)
+// etc
 ```
 
 For more data types, see:
