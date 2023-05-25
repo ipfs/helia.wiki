@@ -42,3 +42,6 @@ In scope: anything that isn't catastrophic if it's off.
 
 Out of scope:
 1. API Docs
+
+## When is Notion used?
+Maintainers that are on the PL EngRes team [sometimes use Notion for one-offs](https://pl-strflt.notion.site/Helia-3cd11e7c9e7d491c93c96d6893aedb65).  This usually happens when need the features of Notion (inline commenting, databases).  In general though we want to default to create content in GitHub for easier discoverability.
