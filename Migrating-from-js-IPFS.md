@@ -210,7 +210,7 @@ const { cid } = await ipfs.add(buf)
 import { unixfs } from '@helia/unixfs'
 
 const fs = unixfs(helia)
-const cid = await fs.importBytes(buf)
+const cid = await fs.addBytes(buf)
 ```
 
 Please see the docs for the [UnixFS](https://ipfs.github.io/helia-unixfs/interfaces/_helia_unixfs.UnixFS.html) type for full details of all available operations.
@@ -233,7 +233,7 @@ const { cid: updatedDirCid } = ipfs.files.stat('/foo')
 import { unixfs } from '@helia/unixfs'
 
 const fs = unixfs(helia)
-const cid = await fs.importBytes(buf)
+const cid = await fs.addBytes(buf)
 
 const emptyDirCid = await fs.mkdir()
 const updatedDirCid = await fs.cp(cid, emptyDirCid, '/foo/bar.txt')
