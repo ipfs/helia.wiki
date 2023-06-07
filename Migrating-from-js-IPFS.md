@@ -256,8 +256,8 @@ await ipfs.key.list()
 **Helia**
 
 ```js
-await helia.libp2p.keyChain.createKey('my-key')
-await helia.libp2p.keyChain.listKeys()
+await helia.libp2p.keychain.createKey('my-key')
+await helia.libp2p.keychain.listKeys()
 // etc
 ```
 
