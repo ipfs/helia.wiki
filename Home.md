@@ -11,6 +11,9 @@ Various pages:
 * [🌞 Branding](./Branding)
 * [💭 Meta](./Meta)
 
+Upgrade guides:
+* [Helia 1.0.0 to 2.0.0](./Upgrade-guide-from-Helia-1.0.0-to-Helia-2.0.0)
+
 Other important links:
 * [📒 API Docs](https://ipfs.github.io/helia)
 * [PL EngRes Helia Docs](https://pl-strflt.notion.site/Helia-3cd11e7c9e7d491c93c96d6893aedb65)
