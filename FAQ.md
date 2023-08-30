@@ -95,7 +95,9 @@ where $USER_AGENT is either the current node.js version (e.g., `v18.16.0`) or th
 
 See [`addHeliaToAgentVersion`](https://github.com/ipfs/helia/blob/ed4985677b62021f76541354ad06b70bd53e929a/packages/helia/src/index.ts#L144) for the source.
 
-### I'm seeing a lot of errors in my browser console when using Helia. How can we catch and handle these errors?
+### ⚠️ Troubleshooting
+
+#### ⏰ I'm seeing a lot of errors in my browser console when using Helia. How can we catch and handle these errors?
 
 Unfortunately, some network transport errors cannot be caught in the browser. This is currently true for 
 
