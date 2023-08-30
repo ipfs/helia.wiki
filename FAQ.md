@@ -106,6 +106,9 @@ Unfortunately, some network transport errors cannot be caught in the browser. Th
 
 Please see https://github.com/ipfs/helia/issues/151#issuecomment-1613511585 for a more detailed explanation.
 
+#### 📞 I am experiencing issues retrieving content created by my Helia node. How can I make this easier?
+
+We have spent much time debugging and troubleshooting various connectivity issues with js-libp2p and Helia documented at https://github.com/ipfs/helia/issues/182. Please follow that tracking issue for further information and updates on improvements in this space.
 
 [ipfs]: https://ipfs.io
 [js-IPFS]: https://github.com/ipfs/js-ipfs
