@@ -194,7 +194,9 @@ Please see the docs for the [KadDHT](https://libp2p.github.io/js-libp2p-kad-dht/
 
 ## Files
 
-The regular files API and the MFS have been unified into the [@helia/unixfs](https://github.com/ipfs/helia-unixfs) module.
+The regular files API is replaced by the [@helia/unixfs](https://github.com/ipfs/helia-unixfs) module.
+
+A Mutable File System implementation is available via [@helia/mfs](https://github.com/ipfs/helia-mfs).
 
 ### Regular Files API
 
@@ -230,16 +232,14 @@ const { cid: updatedDirCid } = ipfs.files.stat('/foo')
 **Helia**
 
 ```js
-import { unixfs } from '@helia/unixfs'
+import { mfs } from '@helia/mfs'
 
-const fs = unixfs(helia)
-const cid = await fs.addBytes(buf)
-
-const emptyDirCid = await fs.mkdir()
-const updatedDirCid = await fs.cp(cid, emptyDirCid, '/foo/bar.txt')
+const fs = mfs(helia)
+await fs.mkdir('/foo')
+await fs.writeBytes(buf, '/foo/bar.txt')
 ```
 
-Please see the docs for the [UnixFS](https://ipfs.github.io/helia-unixfs/interfaces/_helia_unixfs.UnixFS.html) type for full details of all available operations.
+Please see the docs for the [MFS](https://ipfs.github.io/helia-mfs/interfaces/MFS.html) type for full details of all available operations.
 
 ## Key
 
