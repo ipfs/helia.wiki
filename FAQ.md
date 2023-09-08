@@ -97,6 +97,8 @@ See [`addHeliaToAgentVersion`](https://github.com/ipfs/helia/blob/ed4985677b6202
 
 ### ⚠️ Troubleshooting
 
+If you don't see the problem you're running into here, please post questions at https://discuss.ipfs.tech/c/help/helia/40. If you have found a bug, please [open an issue](https://github.com/ipfs/helia/issues/new).
+
 #### ⏰ I'm seeing a lot of errors in my browser console when using Helia. How can we catch and handle these errors?
 
 Unfortunately, some network transport errors cannot be caught in the browser. This is currently true for 
