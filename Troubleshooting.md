@@ -9,8 +9,9 @@ If you don't see the problem you're running into here, please post questions at 
 
 Unfortunately, some network transport errors cannot be caught in the browser. This is currently true for
 
-WebSocketsSecure - (no current tracking issue)
-WebTransport - https://github.com/ipfs/in-web-browsers/issues/211, https://bugs.chromium.org/p/chromium/issues/detail?id=1473980
+* WebSocketsSecure - (no current tracking issue)
+* WebTransport - https://github.com/ipfs/in-web-browsers/issues/211, https://bugs.chromium.org/p/chromium/issues/detail?id=1473980
+
 Please see https://github.com/ipfs/helia/issues/151#issuecomment-1613511585 for a more detailed explanation.
 
 ### 📞 I am experiencing issues retrieving content created by my Helia node. How can I make this easier?
