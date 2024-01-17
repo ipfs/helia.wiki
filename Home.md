@@ -2,16 +2,17 @@ Welcome to the Helia wiki!  Here you'll find our documentation that isn't tied t
 
 In general, we're relying on the right-hand side for navigation.
 
-Various pages:
+## Various pages
 * [🗣️ Manifesto](./Manifesto)
 * [❓ FAQ](./FAQ)
+* [Development and Release Process](./https://github.com/ipfs/helia/wiki/Development-and-Release-Process)
 * [🚛 Migrating from js-IPFS](./Migrating-from-js-IPFS)
-* [🎥 Recordings and Presentations](./Recordings-and-Presentations)
 * [🚀 Projects using Helia](./Projects-using-Helia)
 * [🌞 Branding](./Branding)
 * [💭 Meta](./Meta)
 
-Upgrade guides:
+## Upgrade guides
+
 * [Helia 1.0.0 to 2.0.0](./Upgrade-guide-from-Helia-1.0.0-to-Helia-2.0.0)
 * [Helia 2.0.0 to 3.0.0](./Upgrade-guide-from-Helia-2.0.0-to-Helia-3.0.0)
 * [Helia 3.0.0 to 4.0.0](./Upgrade-guide-from-Helia-3.0.0-to-Helia-4.0.0)
