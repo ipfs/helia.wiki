@@ -13,6 +13,7 @@ Various pages:
 
 Upgrade guides:
 * [Helia 1.0.0 to 2.0.0](./Upgrade-guide-from-Helia-1.0.0-to-Helia-2.0.0)
+* [Helia 2.0.0 to 3.0.0](./Upgrade-guide-from-Helia-2.0.0-to-Helia-3.0.0)
 
 Other important links:
 * [📒 API Docs](https://ipfs.github.io/helia)
