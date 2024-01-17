@@ -60,9 +60,9 @@ const peerInfo = await helia.routing.findPeer(peerId)
 *Before*
 
 ```TypeScript
-const { createHelia } from 'helia'
-const { ipns } from '@helia/ipns'
-const { libp2p } from '@helia/ipns/routers'
+import { createHelia } from 'helia'
+import { ipns } from '@helia/ipns'
+import { libp2p } from '@helia/ipns/routers'
 
 const node = await createHelia()
 const name = ipns(helia, {
@@ -78,8 +78,8 @@ const cid = await name.resolve(peerId)
 *After*
 
 ```TypeScript
-const { createHelia } from 'helia'
-const { ipns } from '@helia/ipns'
+import { createHelia } from 'helia'
+import { ipns } from '@helia/ipns'
 
 const node = await createHelia()
 const name = ipns(helia)
