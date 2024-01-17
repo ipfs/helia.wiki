@@ -4,11 +4,11 @@ Please see the [release notes](https://github.com/ipfs/helia/releases/tag/helia-
 
 ## Migration guide
 
-### HTTP
+### New http only `@halia/http` package 
 
 Helia@4.0.0 aims to increase the viability of [IPFS](https://ipfs.tech/) in web browsers by leaning heavily on [Trustless Gateways](https://specs.ipfs.tech/http-gateways/trustless-gateway/) for block retrieval and [Delegated HTTP Routers](https://specs.ipfs.tech/routing/http-routing-v1/) for other operations such as resolving block providers and [IPNS](https://docs.ipfs.tech/concepts/ipns/).
 
-A new `@helia/http` module is available that implements the [Helia API](https://helia.io/interfaces/_helia_interface.index.Helia.html) defined in `@helia/interface` meaning it is compatible with the full `@helia/*` ecosystem of [helper modules](https://github.com/ipfs/helia#-code-structure).
+The new `@helia/http` module implements the [Helia API](https://helia.io/interfaces/_helia_interface.index.Helia.html) defined in `@helia/interface` meaning it is compatible with the full `@helia/*` ecosystem of [helper modules](https://github.com/ipfs/helia#-code-structure).
 
 ```TypeScript
 import { createHeliaHTTP } from '@helia/http'
@@ -25,9 +25,9 @@ for await (const buf of fs.cat(cid)) {
 }
 ```
 
-### libp2p
+### helia continues to depend on libp2p
 
-`@helia/http` concentrates on using HTTP exclusively, `helia` takes a more varied approach and uses [libp2p](https://www.npmjs.com/package/libp2p) for a fully P2P application.
+The `helia` package takes a more varied approach and continues to use [libp2p](https://www.npmjs.com/package/libp2p) which supports all  transports supported by js-libp2p, e.g. TCP, WebSockets, WebTransport, and WebRTC, in addition to all protocols supported by js-libp2p. 
 
 The `.libp2p` property has been removed from the [Helia API](https://helia.io/interfaces/_helia_interface.index.Helia.html) but it is still present on the return type of the `createHelia` function exported from the `helia` module.
 
