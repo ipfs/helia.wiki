@@ -1,6 +1,6 @@
 ## New features and bug fixes
 
-Please see the [release notes](https://github.com/ipfs/helia/releases/tag/helia-v4.0.0) for the full run-down of all the new features and bug fixes in helia@4.x.x.
+Please see the [release notes](https://github.com/ipfs/helia/releases/tag/helia-v4.0.0) for the full run-down of all the new features and bug fixes in helia`@4.x.x`.
 
 ## Migration guide
 
