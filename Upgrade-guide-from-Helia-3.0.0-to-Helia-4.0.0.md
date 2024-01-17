@@ -33,7 +33,7 @@ The `.libp2p` property has been removed from the [Helia API](https://helia.io/in
 
 If you are using the return types of this function there is nothing to do, otherwise you will have to update your code to use the types from `helia` instead of `@helia/interface`, if you depend on accessing the `.libp2p` property in your code.
 
-### Routing
+### Routing
 
 Because the `.libp2p` property has been removed from the [Helia API](https://helia.io/interfaces/_helia_interface.index.Helia.html) a new `.routing` property has been added to enable use of [Delegated HTTP Routers](https://specs.ipfs.tech/routing/http-routing-v1/) to perform what were previously content and peer routing operations in a libp2p-agnostic way.
 
