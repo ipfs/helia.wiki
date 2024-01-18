@@ -5,7 +5,7 @@ In general, we're relying on the right-hand side for navigation.
 ## Various pages
 * [🗣️ Manifesto](./Manifesto)
 * [❓ FAQ](./FAQ)
-* [Development and Release Process](./https://github.com/ipfs/helia/wiki/Development-and-Release-Process)
+* [Development and Release Process](./Development-and-Release-Process)
 * [🚛 Migrating from js-IPFS](./Migrating-from-js-IPFS)
 * [🚀 Projects using Helia](./Projects-using-Helia)
 * [🌞 Branding](./Branding)
