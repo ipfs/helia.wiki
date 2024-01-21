@@ -4,7 +4,7 @@ Please see the [release notes](https://github.com/ipfs/helia/releases/tag/helia-
 
 ## Migration guide
 
-### New http only `@halia/http` package 
+### New http only `@helia/http` package 
 
 Helia@4.0.0 aims to increase the viability of [IPFS](https://ipfs.tech/) in web browsers by leaning heavily on [Trustless Gateways](https://specs.ipfs.tech/http-gateways/trustless-gateway/) for block retrieval and [Delegated HTTP Routers](https://specs.ipfs.tech/routing/http-routing-v1/) for other operations such as resolving block providers and [IPNS](https://docs.ipfs.tech/concepts/ipns/).
 
