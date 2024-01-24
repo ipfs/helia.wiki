@@ -87,3 +87,21 @@ const name = ipns(helia)
 const peerId = peerIdFromString('123Foo...')
 const cid = await name.resolve(peerId)
 ```
+
+### Pub/Sub
+
+Helia's dependency on [@chainsafe/libp2p-gossipsub](https://www.npmjs.com/package/@chainsafe/libp2p-gossipsub) has been removed. This is because it's not used to resolve or publish IPFS content, and is quite large with many dependencies, and also consumes a non-trivial amount of CPU so is often an unnecessary encumbrance.
+
+If your project requires it, you can restore the previous configuration by passing custom libp2p config to the Helia factory function:
+
+```TypeScript
+import { createHelia, libp2pDefaults } from 'helia'
+import { gossipsub } from '@chainsafe/libp2p-gossipsub'
+
+const libp2pOptions = libp2pDefaults()
+libp2pOptions.services.pubsub = gossipsub()
+
+const helia = await createHelia({
+  libp2p: libp2pOptions
+})
+```
