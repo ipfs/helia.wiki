@@ -9,3 +9,7 @@ Helia is in its early days.  If you're using Helia in production or have a novel
 
 ## dClimate
 dclimate
+
+## OrbitDB 2.0
+
+* https://github.com/orbitdb/orbitdb
