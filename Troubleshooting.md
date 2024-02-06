@@ -20,4 +20,8 @@ We have spent much time debugging and troubleshooting various connectivity issue
 
 ### ⚠️ I am getting `ERR_REQUIRE_ESM` or `ERR_PACKAGE_PATH_NOT_EXPORTED` errors
 
-Helia only exports ESM, not CJS. See https://github.com/ipfs-examples/helia-examples/tree/main/examples/helia-cjs?rgh-link-date=2024-01-04T18%3A31%3A57Z#usage for help
+Helia is a [pure ESM](https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c) module, and not CJS so you cannot `require` it, instead you must use `import`.
+
+Note that if you are using TypeScript or some other transpiler, you must configure it to export ESM - if the export format is CJS it will not work.
+
+If this is not possible, you can use [dynamic imports](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import) to load ESM code from CJS - for an example see https://github.com/ipfs-examples/helia-examples/tree/main/examples/helia-cjs?rgh-link-date=2024-01-04T18%3A31%3A57Z#usage
