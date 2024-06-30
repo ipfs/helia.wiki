@@ -16,8 +16,8 @@ Users are very much encouraged to bundle extra components with their version of 
 
 Extra components currently available are:
 
-- [`@helia/ipns`](https://github.com/ipfs/helia-ipns) - for publishing and resolving [IPNS] names
-- [`@helia/unixfs`](https://github.com/ipfs/helia-unixfs) - for performing [UnixFS] operations
+- [`@helia/ipns`](https://github.com/ipfs/helia/tree/main/packages/ipns#readme) - for publishing and resolving [IPNS] names
+- [`@helia/unixfs`](https://github.com/ipfs/helia/tree/main/packages/unixfs#readme) - for performing [UnixFS] operations
 
 We hope there will be more soon!
 
@@ -31,7 +31,7 @@ That these missing features are being implemented by other filesystems is incred
 
 Currently available filesystems are:
 
-- [`@helia/unixfs`](https://github.com/ipfs/helia-unixfs) - for performing [UnixFS] operations
+- [`@helia/unixfs`](https://github.com/ipfs/helia/tree/main/packages/unixfs#readme) - for performing [UnixFS] operations
 
 We hope there will be more soon!
 
