@@ -8,7 +8,7 @@ Helia is in its early days.  If you're using Helia in production or have a novel
 * https://blog.ipfs.tech/2023-how-to-host-dynamic-content-on-ipfs/
 
 ## dClimate
-dclimate
+* https://github.com/dClimate
 
 ## OrbitDB 2.0
 
