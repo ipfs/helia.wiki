@@ -1,3 +1,17 @@
+## What runtimes are supported by helia?
+
+### Browsers
+
+Helia is an ESM module that should work in the latest browsers, but configurations may be necessary depending on your consuming library and bundler. See https://github.com/ipfs-examples/helia-examples for specific instructions with each bundler.
+
+Browsers have their own support for various transports, you should check https://github.com/libp2p/js-libp2p/blob/main/doc/CONFIGURATION.md#transport for the latest information.
+
+### Non-Browser environments
+
+* LTS Node.js
+* Bun support is still waiting on more crypto feature parity with Node.js: see https://github.com/ipfs-examples/helia-examples/pull/101
+* Deno support is still waiting on more crypto feature parity with Node.js: see https://github.com/ipfs-examples/helia-examples/pull/352
+
 ## How to build Helia
 
 The Helia monorepo uses [aegir](https://github.com/ipfs/aegir) to automate many of the build tasks and generating API documentation.
