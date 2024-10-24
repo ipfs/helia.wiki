@@ -25,4 +25,33 @@ We also publish an release candidate on every commit to allow testing pre-releas
 The `README.md` files for each of the packages in the monorepo are generated from the `@packageDocumentation` in the entry point of each package, for example, the source for the [ipns README](https://github.com/ipfs/helia/blob/main/packages/ipns/README.md) is the [index.ts](https://github.com/ipfs/helia/blob/main/packages/ipns/src/index.ts). 
 
 
+## How to run debug tests with VS Code's built-in debugger
+
+Create the `.vscode/launch.json` file in the root of the repository:
+
+```json
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+        "type": "node",
+        "request": "launch",
+        "name": "Run tests (Node.js)",
+        "runtimeExecutable": "npx",
+        "runtimeArgs": ["aegir", "test", "-t", "node"],
+        "cwd": "${fileDirname}",
+        "console": "integratedTerminal",
+        "internalConsoleOptions": "neverOpen",
+        "env": {
+          "DEBUG": "libp2p*,*:trace"
+        }
+    }
+  ]
+}
+```
+
+Select a test file and run the job using the [“Run and debug”](https://code.visualstudio.com/docs/editor/debugging) in VS Code - it’ll build and run the tests of only the workspace package the selected test file is in.
+
+You can stick a `.only` on an individual test if you just want to run that one.
+
 
