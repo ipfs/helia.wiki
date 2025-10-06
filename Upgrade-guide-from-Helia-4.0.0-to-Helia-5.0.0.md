@@ -10,7 +10,7 @@ The main feature of `helia@5.x.x` is the upgrade to `libp2p@2.x.x`.  There may b
 
 Please see the [libp2p@2.x.x migration guide](https://github.com/libp2p/js-libp2p/blob/main/doc/migrations/v1.0.0-v2.0.0.md) for any changes that will be necessary.
 
-You should upgrade all `@libp2p/*` modules along with `libp2p` to the latest releases and not upgrading them piecemeal.
+You should upgrade all `@libp2p/*` modules along with `libp2p` to the latest releases and not upgrade them piecemeal.
 
 ### `@helia/ipns` works on `PrivateKey` instances
 
