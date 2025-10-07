@@ -64,3 +64,51 @@ const block = await toBuffer(helia.blocks.get(cid, {
 
 // use block
 ```
+
+### `.stream` from `@helia/car` is now `.export`
+
+The old `.export` method from the `@helia/car` module follows a different pattern to all other Helia interfaces, requiring an extra dependency on `@ipld/car` and accepting a `CarWriter` which you then need to redirect elsewhere, and also handle any errors that are thrown during the export.
+
+The `.stream` method accepts one or more `CID` roots and returns an `AsyncGenerator<Uint8Array>` that can be redirected to a file, an HTTP response or somewhere else and is much simpler to use.
+
+The `.stream` method has been renamed `.export` and the old `.export` method removed.
+
+*Before*
+
+```TypeScript
+import { createHelia } from 'helia'
+import { car } from '@helia/car'
+import { CID } from 'multiformats/cid'
+import { CarWriter } from '@ipld/car'
+
+const helia = await createHelia()
+const cid = CID.parse('Qmfoo')
+const c = car(helia)
+
+const { writer, out } = await CarWriter.create([cid])
+
+c.export(cid, writer)
+  .catch(err => {
+    // handle err somehow?
+  })
+
+for await (const chunk of out) {
+  // ...do something with chunk
+}
+```
+
+*After*
+
+```TypeScript
+import { createHelia } from 'helia'
+import { car } from '@helia/car'
+import { CID } from 'multiformats/cid'
+
+const helia = await createHelia()
+const cid = CID.parse('Qmfoo')
+const c = car(helia)
+
+for await (const chunk of c.export(cid)) {
+  // ...do something with chunk
+}
+```
