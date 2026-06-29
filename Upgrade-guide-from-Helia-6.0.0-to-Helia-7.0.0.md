@@ -32,6 +32,27 @@ The `@helia/http` module used to export a factory function that could be used to
 
 Now it exports a function that can configure an existing node with the same functionality.
 
+*Before*
+
+```TypeScript
+import { createHeliaHTTP } from '@helia/http'
+
+const helia = await createHeliaHTTP()
+
+// do Helia things
+```
+
+*After*
+
+```TypeScript
+import { createHelia } from 'helia'
+import { withHTTP } from '@helia/http'
+
+const helia = await withHTTP(createHelia()).start()
+
+// do Helia things
+```
+
 ### `libp2p` is now optional
 
 It's now possible to configure a Helia node that does not use libp2p at all, instead using HTTP routers/block brokers exclusively.
