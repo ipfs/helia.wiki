@@ -18,6 +18,7 @@ In general, we're relying on the right-hand side for navigation.
 * [Helia 3.0.0 to 4.0.0](./Upgrade-guide-from-Helia-3.0.0-to-Helia-4.0.0)
 * [Helia 4.0.0 to 5.0.0](./Upgrade-guide-from-Helia-4.0.0-to-Helia-5.0.0)
 * [Helia 5.0.0 to 6.0.0](./Upgrade-guide-from-Helia-5.0.0-to-Helia-6.0.0)
+* [Helia 6.0.0 to 7.0.0](./Upgrade-guide-from-Helia-6.0.0-to-Helia-7.0.0)
 
 Other important links:
 * [📒 API Docs](https://ipfs.github.io/helia)
