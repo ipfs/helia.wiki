@@ -12,7 +12,7 @@ If you require `secp256k1` it can be loaded at run time by specifying a `cryptoL
 
 ```ts
 import { createHelia } from 'helia'
-import type { Crypto } from '@helia/interface
+import type { Crypto } from '@helia/interface'
 import secp256k1Impl from 'my-secp256k1-module'
 
 const node = await createHelia({
