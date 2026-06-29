@@ -4,6 +4,32 @@ Please see the [release notes](https://github.com/ipfs/helia/releases/tag/helia-
 
 ## Migration guide
 
+### Node creation is now synchronous
+
+The `createHelia` function used to return a promise of a running node, now it returns the node in a `stopped` state and the user must await the result of the `.start()` method.
+
+This gives greater control of the node's lifecycle.
+
+*Before*
+
+```TypeScript
+import { createHelia } from 'helia'
+
+const helia = await createHelia()
+
+// do Helia things
+```
+
+*After*
+
+```TypeScript
+import { createHelia } from 'helia'
+
+const helia = await createHelia().start()
+
+// do Helia things
+```
+
 ### `secp256k1` support has been removed
 
 `secp256k1` is a style of PeerId used by the Ethereum network.  It is not used by IPFS so it has been removed from the default config.
