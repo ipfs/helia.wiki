@@ -1,0 +1,41 @@
+## New features and bug fixes
+
+Please see the [release notes](https://github.com/ipfs/helia/releases/tag/helia-v7.0.0) for the full run-down of all the new features and bug fixes in helia`@7.x.x`.
+
+## Migration guide
+
+### `secp256k1` support has been removed
+
+`secp256k1` is a style of PeerId used by the Ethereum network.  It is not used by IPFS so it has been removed from the default config.
+
+If you require `secp256k1` it can be loaded at run time by specifying a `cryptoLoader` function:
+
+```ts
+import { createHelia } from 'helia'
+import type { Crypto } from '@helia/interface
+import secp256k1Impl from 'my-secp256k1-module'
+
+const node = await createHelia({
+  loadCrypto: (codeOrName: number | string, options?: AbortOptions): Crypto {
+    if (codeOrName === 'secp256k1' || codeOrName === 2) {
+      return secp256k1Impl
+    }
+    
+    throw new Error(`Unknown crypto scheme ${codeOrName}`)
+  }
+})
+```
+
+### `@helia/http` now configured http routers/block brokers
+
+The `@helia/http` module used to export a factory function that could be used to create a Helia node that used HTTP routers/block brokers.
+
+Now it exports a function that can configure an existing node with the same functionality.
+
+### `libp2p` is now optional
+
+It's now possible to configure a Helia node that does not use libp2p at all, instead using HTTP routers/block brokers exclusively.
+
+Previously a minimal libp2p node would still be present to satisfy the API requirements and provide a keychain for use with IPNS, etc, but these have now been removed.
+
+A Helia-specific keychain is now present that works with WebCrypto based RSA/Ed25519 keys, but heavyweight libp2p dependencies are no longer used for this.
