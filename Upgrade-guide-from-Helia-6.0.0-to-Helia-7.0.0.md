@@ -86,3 +86,19 @@ It's now possible to configure a Helia node that does not use libp2p at all, ins
 Previously a minimal libp2p node would still be present to satisfy the API requirements and provide a keychain for use with IPNS, etc, but these have now been removed.
 
 A Helia-specific keychain is now present that works with WebCrypto based RSA/Ed25519 keys, but heavyweight libp2p dependencies are no longer used for this.
+
+Libp2p-related types and default values have moved to the `@helia/libp2p` module:
+
+*Before*
+
+```ts
+import { libp2pDefaults } from 'helia'
+import type { DefaultLibp2pServices } from 'helia'
+```
+
+*After*
+
+```ts
+import { libp2pDefaults } from '@helia/libp2p'
+import type { DefaultLibp2pServices } from '@helia/libp2p'
+```
