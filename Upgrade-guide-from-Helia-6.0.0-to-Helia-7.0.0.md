@@ -87,7 +87,7 @@ Previously a minimal libp2p node would still be present to satisfy the API requi
 
 A Helia-specific keychain is now present that works with WebCrypto based RSA/Ed25519 keys, but heavyweight libp2p dependencies are no longer used for this.
 
-Libp2p-related types and default values have moved to the `@helia/libp2p` module:
+#### Libp2p-related types and default values have moved to the `@helia/libp2p` module:
 
 *Before*
 
@@ -101,4 +101,33 @@ import type { DefaultLibp2pServices } from 'helia'
 ```ts
 import { libp2pDefaults } from '@helia/libp2p'
 import type { DefaultLibp2pServices } from '@helia/libp2p'
+```
+
+#### The `libp2p` init option has been removed from helia
+
+Instead pass it to the `withLibp2p` function:
+
+*Before*
+
+```ts
+import { createHelia } from 'helia'
+
+const node = await createHelia({
+  libp2p: {
+    // ...libp2p args
+  }
+})
+```
+
+*After*
+
+Note that we switch to `createHeliaLight` to pass libp2p args, `createHelia` will supply the default libp2p config.
+
+```ts
+import { createHeliaLight } from 'helia'
+import { withLibp2p } from '@helia/libp2p'
+
+const node = await withLibp2p(createHeliaLight(), {
+  // ...libp2p args
+}).start()
 ```
