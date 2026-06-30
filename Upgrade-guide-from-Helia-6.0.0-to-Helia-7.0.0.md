@@ -131,3 +131,7 @@ const node = await withLibp2p(createHeliaLight(), {
   // ...libp2p args
 }).start()
 ```
+
+#### Where PeerIds were passed, use CIDs instead
+
+Instead of using `PeerId` instances, use `CID`s with the `libp2p-key` codec instead.
